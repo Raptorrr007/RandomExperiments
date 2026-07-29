@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node .claude/skills/motion-audit/scripts/audit-motion.mjs:*)",
+      "Bash(node .claude/skills/perf/scripts/perf-gate.mjs:*)",
+      "Bash(node .claude/skills/rive-types/scripts/generate-rive-types.mjs:*)",
+      "Bash(npm run audit:motion:*)",
+      "Bash(npm run perf:*)",
+      "Bash(npm run rive:types:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(npx playwright show-report:*)",
+      "Bash(npx tsc --noEmit:*)"
+    ]
+  },
+  "env": {
+    "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1"
+  }
+}

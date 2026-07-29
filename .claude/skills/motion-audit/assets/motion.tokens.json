@@ -1,0 +1,66 @@
+{
+  "$comment": [
+    "Starter motion token system — 5 duration steps, 3 easing curves, semantic",
+    "intent layer. Replace these values with the real ones from the Jupiter",
+    "system; the structure is what matters, not these defaults.",
+    "",
+    "Durations are in milliseconds. The audit script accepts a value written",
+    "either in ms (CSS) or seconds (GSAP/Motion) and normalises before checking.",
+    "",
+    "The intent layer is the part that makes this a system rather than a scale:",
+    "components should reference an intent ('this is feedback'), not a raw step",
+    "('this is 180ms'). Intent survives a retune of the underlying values."
+  ],
+
+  "durations": {
+    "instant": 100,
+    "quick": 180,
+    "base": 260,
+    "slow": 400,
+    "deliberate": 640
+  },
+
+  "easings": {
+    "standard": "cubic-bezier(0.2, 0, 0, 1)",
+    "entrance": "cubic-bezier(0, 0, 0, 1)",
+    "exit": "cubic-bezier(0.3, 0, 1, 1)"
+  },
+
+  "allow": {
+    "$comment": [
+      "Deliberate exceptions. Each one should have a reason you'd defend out",
+      "loud — an allowlist that grows whenever the audit is inconvenient stops",
+      "constraining anything, which was the point of having a scale."
+    ],
+    "easings": ["none", "linear"],
+    "durations": []
+  },
+
+  "intents": {
+    "feedback": {
+      "duration": "instant",
+      "easing": "standard",
+      "use": "Direct response to a tap — button press, toggle, checkbox. Must feel simultaneous with the touch."
+    },
+    "reveal": {
+      "duration": "quick",
+      "easing": "entrance",
+      "use": "Something arrives — tooltip, inline error, dropdown. Decelerating so it settles rather than snaps."
+    },
+    "transition": {
+      "duration": "base",
+      "easing": "standard",
+      "use": "Screen-to-screen and state-to-state within a flow. The workhorse."
+    },
+    "dismiss": {
+      "duration": "quick",
+      "easing": "exit",
+      "use": "Something leaves. Faster than its entrance and accelerating — nobody wants to wait on a goodbye."
+    },
+    "celebrate": {
+      "duration": "deliberate",
+      "easing": "entrance",
+      "use": "Earned moments only — payment success, reward unlock. Rare by design; overuse is what makes an app feel slow."
+    }
+  }
+}

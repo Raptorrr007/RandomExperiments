@@ -1,0 +1,128 @@
+---
+# ── Card + SEO ──────────────────────────────────────────────────────────────
+slug: TODO-kebab-case-slug
+title: TODO Project name
+# Tag by what you OWNED and at what scale. Never reuse the same tag across
+# projects — a repeated label carries no information on any of them.
+tags:
+  - TODO Flow redesign
+  - TODO A/B tested
+  - TODO 3.5M users
+company: TODO
+role: TODO What you personally owned
+timeframe: TODO 2025
+# ── The numbers. These render above the fold, before any image. ─────────────
+# Highest tier available (see SKILL.md "Handling missing metrics"). Do not
+# invent. Omit the array entirely rather than padding it with vagueness.
+metrics:
+  - value: TODO 3.5M+
+    label: TODO users reached
+  - value: TODO 17%
+    label: TODO cross-sell uplift
+  - value: TODO 75%
+    label: TODO preferred in A/B test (n=51)
+# ── Media ───────────────────────────────────────────────────────────────────
+cover: TODO /work/slug/cover.webp
+ogImage: TODO /work/slug/og.png
+# Every motion/canvas embed needs a poster + video fallback for low-end
+# devices and link-preview contexts.
+poster: TODO /work/slug/poster.webp
+---
+
+{/*
+  Order is deliberate: outcome first, story second. Reviewers decide whether
+  to keep reading in ~10 seconds, so the payoff cannot live at the bottom.
+
+  Leave TODO markers visible until filled. A visible gap gets closed; a
+  deleted section gets forgotten.
+*/}
+
+<Hero>
+  TODO One sentence: what this is and what changed. Written for someone who
+  will read this line and nothing else.
+</Hero>
+
+<Metrics />
+
+## The problem
+
+TODO What was broken, for whom, and how you knew — the signal that started
+this, not a generic statement that the old screen "felt dated". Name the
+evidence: the ticket volume, the drop-off, the support theme, the metric.
+
+## What I couldn't change
+
+TODO The constraints. Regulatory copy that was legally fixed, an API that
+returned one shape, a launch date, a platform the design system didn't cover,
+a stakeholder position you had to design around.
+
+This is the section people skip and the one that most reliably signals
+seniority — design without constraints reads as decoration. If this section is
+thin, the case study is thin.
+
+## What I tried
+
+TODO The directions that didn't ship, and why each was killed. Show the work:
+sketches, dead ends, the version that tested badly.
+
+Two or three real alternatives with real reasons for rejection. "Explored
+several directions" is not this section.
+
+<Figure src="TODO" alt="TODO">
+  TODO Every image needs a sentence saying what to look at and why it's here.
+  If you can't write that sentence, cut the image.
+</Figure>
+
+## What I decided — and what it cost
+
+TODO The decision, then the tradeoff. Every genuine decision has a cost; a
+decision presented as pure win reads as marketing.
+
+Pattern that works:
+"I removed X to make room for Y. That cost Z for [user group]. I accepted it
+because [evidence]."
+
+<BeforeAfter
+  before="TODO"
+  after="TODO"
+  caption="TODO Name the structural change, not the visual one — what moved,
+  what was removed, what was added, and why."
+>
+  {/*
+    Both sides must show the same state, same data, same flow. A mismatched
+    comparison reads as apples-to-oranges and costs you the argument.
+    If they genuinely must differ, say so here explicitly.
+  */}
+</BeforeAfter>
+
+## What shipped
+
+TODO What actually went live, and specifically what you owned versus what the
+team owned. Be precise — vague collective credit reads as no credit.
+
+{/*
+  Prefer a live, interactive embed over a video of a prototype. "Recording of
+  an animation" and "this person builds" are read very differently.
+  Always ship a poster + video fallback.
+*/}
+<Embed src="TODO" poster="TODO" fallback="TODO" />
+
+## What changed
+
+TODO The measured result, with a baseline where one exists. State the
+mechanism, not just the number — *why* did it move? The mechanism is the
+interesting part and it's usually one structural decision you consider too
+obvious to mention.
+
+<Evidence>
+  TODO Redraw validation as a designed artifact — "75% of power users
+  preferred the new flow (n=51)". Do not paste a raw Slack or dashboard
+  screenshot with avatars and UI chrome; the instinct to include evidence is
+  right, the raw paste undercuts it.
+</Evidence>
+
+## What I'd do differently
+
+TODO Optional, and disproportionately effective. A specific, non-performative
+reflection reads as senior. Skip it entirely rather than writing "I'd manage
+stakeholders better."
